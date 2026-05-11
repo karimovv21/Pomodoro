@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body class="grid place-content-center bg-[#AF4949]">
+    <div
+      id="card"
+      class="mt-[70px] w-[500px] h-[350px] bg-[#B05E5E] rounded-xl p-[40px]"
+    >
+      <div class="flex items-center gap-[20px] z-10">
+        <button
+          class="w-[180px] h-[36px] text-white rounded-sm font-bold text-[18px]"
+          id="btn1"
+        >
+          Pomodoro
+        </button>
+        <button
+          class="w-[180px] h-[36px] text-white rounded-sm font-bold text-[18px]"
+          id="btn2"
+        >
+          Short Break
+        </button>
+        <button
+          class="w-[180px] h-[36px] text-white rounded-sm font-bold text-[18px]"
+          id="btn3"
+        >
+          Long Break
+        </button>
+        <audio id="kitchen" src="./kitchen.mp3" type="audio/mpeg"></audio>
+      </div>
+      <div
+        id="timer"
+        class="text-[120px] z-[-10] text-white font-bold text-center mt-[60px]"
+      >
+        25:00
+      </div>
+      <div class="flex items-center justify-center gap-[30px] mt-[50px]">
+        <button
+          id="start"
+          class="w-[150px] h-[46px] bg-white rounded-2xl text-[22px] text-center font-bold"
+        >
+          Start
+        </button>
+        <audio id="btn_voise" src="./btn_voise.mp3" type="audio/mpeg"></audio>
+        <button
+          id="pause"
+          class="w-[150px] h-[46px] bg-white rounded-2xl text-[22px] text-center font-bold"
+        >
+          Pause
+        </button>
+      </div>
+    </div>
+    <div>
+      <h1 class="text-center mt-[20px] text-gray-300 text-[20px] font-serif">
+        #1
+      </h1>
+      <h1 id="task_text" class="text-center text-white text-[20px] font-serif">
+        Time to focus!
+      </h1>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex items-center justify-between">
+        <h1 class="text-[24px] text-white font-serif">Tasks</h1>
+        <button>
+          <img class="w-[25px] h-[25px]" src="./hamburger.svg" alt="" />
+        </button>
+      </div>
+      <hr class="mt-[10px] border border-[1.2px]" />
+    </div>
+    <div id="container" class="flex flex-col items-center justify-between gap-[12px]"></div>
+    <form class="w-[500px] h-[250px] bg-white rounded-2xl mt-[20px] p-[20px]">
+      <input class="w-[460px] h-[56px] outline-none text-[24px] font-bold" type="text" id="taskInput" placeholder="What are you working on?" />
+      <h2 class="mt-[12px] text-[18px] font-bold">Est Pomodoros</h2>
+      <div class="flex items-center gap-[12px] mt-[12px]">
+        <input disabled="false" class="h-[36px] w-[56px] bg-gray-300 rounded-md p-[8px] text-[18px] outline-none" type="text" placeholder="1" id="litleInput" />
+        <div class="flex items-center gap-[12px]">
+          <button id="plus" class="plus w-[36px] h-[36px] text-[22px] border-[2px]  font-serif rounded-md text-center" >
+            +
+          </button>
+          <button id="minus" class="plus w-[36px] h-[36px] text-[22px] border-[2px]  font-serif rounded-md text-center">
+            -
+          </button>
+        </div>
+      </div>
+      <div class="flex items-end justify-end gap-[12px] mt-[20px]">
+        <button id="Cancel" class="w-[66px] h-[38px] rounded-lg text-gray-500 font-medium">Cancel</button>
+        <button id="Save" class="w-[66px] h-[38px] rounded-lg text bg-gray-600 font-medium text-white ">Save</button>
+      </div>
+    </form>
+    <div class="grid place-content-center">
+      <button
+        id="addBtn"
+        class="addBtn text-[20px] w-[500px] h-[66px] bg-[#9E3F3F] mt-[30px] rounded-2xl flex items-center justify-center gap-[7px] text-[#BF7F7F] font-bold"
+      >
+        <img class="w-[20px] h-[20px]" src="./image.png" alt="" />
+        Add Task
+      </button>
+    </div>
+  </body>
+</html>

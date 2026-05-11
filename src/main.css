@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button:active{
+    transform: scale(0.87);
+    transition: all 0.6s ease;
+}
+
+#timer{
+    line-height: 80px;
+}
+
+.addBtn{
+    border: dashed 2px #BF7F7F;
+}
+
+.todo{
+    width: 500px;
+    height: 350px;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.plus{
+    border: 1px solid black;
+}
+
+#pause{
+    display: none;
+}
+
+#Cancel:hover{
+    background-color: #E0E0E0;
+}
+
+.box{
+    width: 500px;
+    height: 56px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding-left: 20px;
+    font-size: 22px;
+    font-family: bold;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
+}
+
+.trueImg{
+    width: 25px;
+    height: 25px;
+}
+
+.hamburger{
+    width: 30px;
+    height: 30px;
+    margin-left: 330px;
+}
+
+form{
+    display: none;
+}
